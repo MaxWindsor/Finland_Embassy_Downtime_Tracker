@@ -1,0 +1,112 @@
+{
+    "Algeria": [
+        {
+            "City": "Algiers",
+            "Close_Date": "2026-11-16",
+            "Reopen_Date": "2026-11-17",
+            "coordinates": [36.7514, 3.0478]
+        }
+    ],
+    "Australia": [
+        {
+            "City": "Canberra",
+            "Close_Date": "2026-11-10",
+            "Reopen_Date": "2026-11-11",
+            "coordinates": [-35.3029, 149.1156]
+        }
+    ],
+    "Canada": [
+        {
+            "City": "Ottawa",
+            "Close_Date": "2026-11-11",
+            "Reopen_Date": "2026-11-12",
+            "coordinates": [45.4219, -75.6964]
+        }
+    ],
+    "Czech_Republic": [
+        {
+            "City": "Prague",
+            "Close_Date": "2026-11-17",
+            "Reopen_Date": "2026-11-18",
+            "coordinates": [50.08425, 14.40577]
+        }
+    ],
+    "Denmark": [
+        {
+            "City": "Copenhagen",
+            "Close_Date": "2026-11-27",
+            "Reopen_Date": "2026-11-30",
+            "coordinates": [55.68898, 12.59048]
+        }
+    ],
+    "Iceland": [
+        {
+            "City": "Reykjavik",
+            "Close_Date": "2026-11-12",
+            "Reopen_Date": "2026-11-13",
+            "coordinates": [64.1483, -21.9507]
+        }
+    ],
+    "India": [
+        {
+            "City": "New_Delhi",
+            "Close_Date": "2026-10-20",
+            "Reopen_Date": "2026-10-21",
+            "coordinates": [28.5957, 77.1852]
+        },
+        {
+            "City": "Mumbai",
+            "Close_Date": "2026-10-20",
+            "Reopen_Date": "2026-10-21",
+            "coordinates": [19.0689, 72.8689]
+        }
+    ],
+    "Ireland": [
+        {
+            "City": "Dublin",
+            "Close_Date": "2026-10-26",
+            "Reopen_Date": "2026-10-27",
+            "coordinates": [53.33255, -6.262]
+        }
+    ],
+    "Morocco": [
+        {
+            "City": "Rabat",
+            "Close_Date": "2026-10-29",
+            "Reopen_Date": "2026-10-30",
+            "coordinates": [33.9896, -6.8311]
+        }
+    ],
+    "Netherlands": [
+        {
+            "City": "The Hague",
+            "Close_Date": "2026-10-26",
+            "Reopen_Date": "2026-10-27",
+            "coordinates": [52.0796, 4.3188]
+        }
+    ],
+    "Nigeria": [
+        {
+            "City": "Abuja",
+            "Close_Date": "2026-11-20",
+            "Reopen_Date": "2026-11-23",
+            "coordinates": [9.02894, 7.51954]
+        }
+    ],
+    "Poland": [
+        {
+            "City": "Warsaw",
+            "Close_Date": "2026-11-20",
+            "Reopen_Date": "2026-11-23",
+            "coordinates": [52.222911, 21.022881]
+        }
+    ],
+    "Zambia": [
+        {
+            "City": "Lusaka",
+            "Close_Date": "2026-10-26",
+            "Reopen_Date": "2026-10-27",
+            "coordinates": [-15.41625, 28.31871]
+        }
+    ]
+}
